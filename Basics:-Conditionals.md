@@ -43,3 +43,4 @@ Can be written as:
 ``` Python
 z = x if x > 0 else y
 ```
+This is particularly useful when using complex statements where conditional values are needed.
