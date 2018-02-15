@@ -1,5 +1,5 @@
 # If then Else
-More often then not, you will need to use some conditional logic for special cases or basic logic. You can accomplish this using `if`, `elif`, and `else` statements.
+More often then not, you will need to use some conditional logic for special cases or basic logic. You can accomplish this using `if`, `elif`, and `else` statements.  `if` statements can be used on their own with a single condition, or followed by any number of `elif` statements that have conditions of their own (which execute if and only if the previous condition fails for the previous `if`/`elif` statement).  `else` statements can be tagged on the end for default cases where all previous cases fail (note: this means they **must** be placed last in an `if`-`elif` chain)
 
 ``` Python
 x, y = ...
