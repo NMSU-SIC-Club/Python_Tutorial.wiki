@@ -8,3 +8,4 @@ This wiki is intended to be a guide to various Python Topics related to the exam
 * [[Variables|Basics: Variables]]
 * [[Conditionals|Basics: Conditionals]]
 * [[Loops|Basics: Loops]]
+## Getting Useful
