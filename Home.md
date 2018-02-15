@@ -7,3 +7,4 @@ This wiki is intended to be a guide to various Python Topics related to the exam
 ## Basics
 * [[Variables|Basics: Variables]]
 * [[Conditionals|Basics: Conditionals]]
+* [[Loops|Basics: Loops]]
