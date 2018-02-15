@@ -77,4 +77,30 @@ print("<%d,%d,%d>" % (x, y, z)) # '<2,5,1>'
 
 See Formatting Strings for additional info.
 
-## 
+# Collections
+Think of collections as a bunch of values put together.  You can put anything into a collection, and different types of collections work differently.
+
+## Lists
+Lists collections are several objects that have definite indexes in the collection.  That is, there is a first-element, last-element, and everything in-between.  You can access these values with index values or via iteration of each element.  
+The first element is at index `0` and the last one-less than the size of the list.
+
+``` Python
+data = [2.3, 4.4, -0.8, 11.3]
+print(data[0])               # 2.3
+print(len(data))             # 4
+print(data[3])               # 11.3
+```
+
+You can also index lists with negative values.  `-1` starts at the end of a list.
+``` Python
+print(data[-1])               # 11.3
+print(len(data))              # 4
+print(data[-4])               # 2.3
+```
+
+You can even get subarrays using index ranges, where the start index is included but the last index is not.  These ranges can be left open-ended to extend to list boundaries:
+``` Python
+print(data[1:3])              # [4.4, -0.8]
+print(data[2:])               # [-0.8, 11.3]
+print(data[:3])               # [2.3, 4.4, -0.8]
+```
